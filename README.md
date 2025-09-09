@@ -80,8 +80,8 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
-- [Rounak Jain](https://github.com/rounak-jain01)
+- [Lakshya Saxena](https://github.com/lakshyasaxena07)
 
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/rounak-jain01/Rock-Paper-and-Scissor-Game/issues).
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/lakshyasaxena07/Rock-Paper-and-Scissor-Game/issues).
